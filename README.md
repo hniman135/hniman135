@@ -19,19 +19,18 @@ Firmware for sensors, displays and connected devices, then the web that turns th
 ### Now
 
 > [!NOTE]
-> **Now**
 > - Building a local voice assistant on the ESP32-3248S035R
 > - Studying RISC-V and computer architecture
 > - Writing Angular and .NET for enterprise document workflows
 
 ### Stack
 
-```mermaid
-flowchart LR
-  S["Sensors<br/>I2C · SPI · UART"] --> M["MCU<br/>C · C++ · STM32"]
-  M --> Q["MQTT<br/>Wi-Fi · NB-IoT"]
-  Q --> W["Web<br/>Angular · .NET"]
-```
+| Layer | Tools |
+| :--- | :--- |
+| Firmware | C, C++, STM32, ESP32, AT32, 8051 |
+| Connectivity | MQTT, NB-IoT, Wi-Fi, UART, SPI, I2C |
+| Web | Angular, TypeScript, .NET, C# |
+| Tools | Git, Linux, Python, Scala |
 
 ### Education
 
