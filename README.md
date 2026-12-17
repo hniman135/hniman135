@@ -1,20 +1,10 @@
 <p align="center">
-  <img src="./assets/swiss-grid.svg" alt="Minh Mẫn — Embedded & full-stack developer" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/signal-path.svg" alt="Signal path: sensor, MCU, MQTT, web" width="100%" />
+  <img src="./assets/tech-sphere.svg" alt="Minh Mẫn — embedded systems and full-stack developer" width="100%" />
 </p>
 
 ### About
 
-I study Embedded Systems at UIT and build firmware for sensors, displays and connected devices. Most projects start on a breadboard and end in a web interface.
-
-### Now
-
-- Building a local voice assistant on the ESP32-3248S035R
-- Studying RISC-V and computer architecture
-- Writing Angular and .NET for enterprise document workflows
+Firmware for sensors, displays and connected devices, then the web that turns their data into something useful. Built from pin to page.
 
 ### Selected work
 
@@ -24,9 +14,11 @@ I study Embedded Systems at UIT and build firmware for sensors, displays and con
 - **[NB-IoT GPS tracker](https://github.com/hniman135/Tracking_IOT)** — GPS data collection device over NB-IoT
 - **[RISC-V CPU](https://github.com/hniman135/riscv-cpu)** — CPU core written in Scala
 
-<p align="center">
-  <img src="./assets/languages.svg" alt="Public work by primary language: C 14, Python 8, C++ 2, other 13" width="100%" />
-</p>
+### Now
+
+- Building a local voice assistant on the ESP32-3248S035R
+- Studying RISC-V and computer architecture
+- Writing Angular and .NET for enterprise document workflows
 
 ### Stack
 
