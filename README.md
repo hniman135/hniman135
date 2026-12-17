@@ -8,24 +8,30 @@ Firmware for sensors, displays and connected devices, then the web that turns th
 
 ### Selected work
 
-- **[ESP32 weather station](https://github.com/hniman135/esp32-3248s035r-weather-station)** — 320×480 ST7796 display with live OpenWeather data
-- **[ESP32 voice assistant](https://github.com/hniman135/esp32-3248s035r-local-assistant)** — push-to-talk firmware with a FastAPI backend
-- **[ESP32 barcode scanner](https://github.com/hniman135/ESP32-GM65-Barcode-Scanner-with-MQTT-Integration)** — GM65 scans published to MQTT with timestamps
-- **[NB-IoT GPS tracker](https://github.com/hniman135/Tracking_IOT)** — GPS data collection device over NB-IoT
-- **[RISC-V CPU](https://github.com/hniman135/riscv-cpu)** — CPU core written in Scala
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [ESP32 weather station](https://github.com/hniman135/esp32-3248s035r-weather-station) | 320×480 ST7796 display with live OpenWeather data | C++, TFT_eSPI |
+| [ESP32 voice assistant](https://github.com/hniman135/esp32-3248s035r-local-assistant) | Push-to-talk firmware with a FastAPI backend | C++, FastAPI |
+| [ESP32 barcode scanner](https://github.com/hniman135/ESP32-GM65-Barcode-Scanner-with-MQTT-Integration) | GM65 scans published to MQTT with timestamps | C++, MQTT |
+| [NB-IoT GPS tracker](https://github.com/hniman135/Tracking_IOT) | GPS data collection over NB-IoT | C, NB-IoT |
+| [RISC-V CPU](https://github.com/hniman135/riscv-cpu) | CPU core written in Scala | Scala |
 
 ### Now
 
-- Building a local voice assistant on the ESP32-3248S035R
-- Studying RISC-V and computer architecture
-- Writing Angular and .NET for enterprise document workflows
+> [!NOTE]
+> **Now**
+> - Building a local voice assistant on the ESP32-3248S035R
+> - Studying RISC-V and computer architecture
+> - Writing Angular and .NET for enterprise document workflows
 
 ### Stack
 
-- **Firmware** — C, C++, STM32, ESP32, AT32, 8051
-- **Connectivity** — MQTT, NB-IoT, Wi-Fi, UART, SPI, I2C
-- **Web** — Angular, TypeScript, .NET, C#
-- **Tools** — Git, Linux, Python, Scala
+```mermaid
+flowchart LR
+  S["Sensors<br/>I2C · SPI · UART"] --> M["MCU<br/>C · C++ · STM32"]
+  M --> Q["MQTT<br/>Wi-Fi · NB-IoT"]
+  Q --> W["Web<br/>Angular · .NET"]
+```
 
 ### Education
 
@@ -33,4 +39,6 @@ Firmware for sensors, displays and connected devices, then the web that turns th
 
 ### Contact
 
-[GitHub](https://github.com/hniman135) · [Email](mailto:20521594@gm.uit.edu.vn) · [Facebook](https://www.facebook.com/minn.maan/)
+| GitHub | Email | Facebook |
+| :--- | :--- | :--- |
+| [hniman135](https://github.com/hniman135) | [20521594@gm.uit.edu.vn](mailto:20521594@gm.uit.edu.vn) | [minn.maan](https://www.facebook.com/minn.maan/) |
