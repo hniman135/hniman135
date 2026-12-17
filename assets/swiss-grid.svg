@@ -30,7 +30,7 @@
 
     <!-- Name: columns 1–7, set to the baseline at 240. -->
     <text x="66" y="236" font-size="140" font-weight="700" fill="#0f0f0f" letter-spacing="-7" data-slot="name_first" data-max="5">Minh</text>
-    <text x="470" y="236" font-size="140" font-weight="700" fill="#d0021b" letter-spacing="-7" data-slot="name_last" data-max="4">Hiếu</text>
+    <text x="470" y="236" font-size="140" font-weight="700" fill="#d0021b" letter-spacing="-7" data-slot="name_last" data-max="4">Mẫn</text>
 
     <!-- Statement: columns 9–12, ragged right, top-aligned to the 156 baseline. -->
     <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_one" data-max="32">Firmware for sensors,</text>

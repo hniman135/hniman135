@@ -1,15 +1,35 @@
 <p align="center">
-  <img src="./assets/swiss-grid.svg" alt="Minh Hiếu — Embedded & full-stack developer" width="100%" />
+  <img src="./assets/swiss-grid.svg" alt="Minh Mẫn — Embedded & full-stack developer" width="100%" />
 </p>
 
-### What I build
+### About
 
-Embedded Systems student in Vietnam. I build firmware for sensors, displays and connected devices, and the web systems that turn their data into something useful.
+I study Embedded Systems at UIT and build firmware for sensors, displays and connected devices. Most projects start on a breadboard and end in a web interface.
+
+### Now
+
+- Building a local voice assistant on the ESP32-3248S035R
+- Studying RISC-V and computer architecture
+- Writing Angular and .NET for enterprise document workflows
 
 ### Selected work
 
-- **[ESP32 weather station](https://github.com/hniman135/esp32-3248s035r-weather-station)** — ST7796 UI with live OpenWeather data
-- **[ESP32 voice assistant](https://github.com/hniman135/esp32-3248s035r-local-assistant)** — Push-to-talk firmware and FastAPI backend
+- **[ESP32 weather station](https://github.com/hniman135/esp32-3248s035r-weather-station)** — 320×480 ST7796 display with live OpenWeather data
+- **[ESP32 voice assistant](https://github.com/hniman135/esp32-3248s035r-local-assistant)** — push-to-talk firmware with a FastAPI backend
 - **[ESP32 barcode scanner](https://github.com/hniman135/ESP32-GM65-Barcode-Scanner-with-MQTT-Integration)** — GM65 scans published to MQTT with timestamps
+- **[NB-IoT GPS tracker](https://github.com/hniman135/Tracking_IOT)** — GPS data collection device over NB-IoT
+- **[RISC-V CPU](https://github.com/hniman135/riscv-cpu)** — CPU core written in Scala
 
-— [github.com/hniman135](https://github.com/hniman135) · [20521594@gm.uit.edu.vn](mailto:20521594@gm.uit.edu.vn)
+### Stack
+
+| Firmware | Connectivity | Web | Tools |
+| --- | --- | --- | --- |
+| C, C++, STM32, ESP32, AT32, 8051 | MQTT, NB-IoT, Wi-Fi, UART, SPI, I2C | Angular, TypeScript, .NET, C# | Git, Linux, Python, Scala |
+
+### Education
+
+**University of Information Technology (UIT)** — Embedded Systems
+
+### Contact
+
+[GitHub](https://github.com/hniman135) · [Email](mailto:20521594@gm.uit.edu.vn) · [Facebook](https://www.facebook.com/minn.maan/)
