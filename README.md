@@ -22,9 +22,10 @@ I study Embedded Systems at UIT and build firmware for sensors, displays and con
 
 ### Stack
 
-| Firmware | Connectivity | Web | Tools |
-| --- | --- | --- | --- |
-| C, C++, STM32, ESP32, AT32, 8051 | MQTT, NB-IoT, Wi-Fi, UART, SPI, I2C | Angular, TypeScript, .NET, C# | Git, Linux, Python, Scala |
+- **Firmware** — C, C++, STM32, ESP32, AT32, 8051
+- **Connectivity** — MQTT, NB-IoT, Wi-Fi, UART, SPI, I2C
+- **Web** — Angular, TypeScript, .NET, C#
+- **Tools** — Git, Linux, Python, Scala
 
 ### Education
 
