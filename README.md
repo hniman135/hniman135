@@ -24,6 +24,10 @@ I study Embedded Systems at UIT and build firmware for sensors, displays and con
 - **[NB-IoT GPS tracker](https://github.com/hniman135/Tracking_IOT)** — GPS data collection device over NB-IoT
 - **[RISC-V CPU](https://github.com/hniman135/riscv-cpu)** — CPU core written in Scala
 
+<p align="center">
+  <img src="./assets/languages.svg" alt="Public work by primary language: C 14, Python 8, C++ 2, other 13" width="100%" />
+</p>
+
 ### Stack
 
 - **Firmware** — C, C++, STM32, ESP32, AT32, 8051
