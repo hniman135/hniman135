@@ -2,6 +2,10 @@
   <img src="./assets/swiss-grid.svg" alt="Minh Mẫn — Embedded & full-stack developer" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/signal-path.svg" alt="Signal path: sensor, MCU, MQTT, web" width="100%" />
+</p>
+
 ### About
 
 I study Embedded Systems at UIT and build firmware for sensors, displays and connected devices. Most projects start on a breadboard and end in a web interface.
